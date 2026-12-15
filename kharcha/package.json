@@ -1,0 +1,22 @@
+{
+  "name": "kharcha",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@capacitor/core": "^7",
+    "@capacitor/haptics": "^7",
+    "@capacitor/local-notifications": "^7",
+    "@capacitor/ios": "^7",
+    "@capacitor/android": "^7",
+    "@aparajita/capacitor-biometric-auth": "^9",
+    "@capacitor/status-bar": "^7"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7",
+    "@capacitor/assets": "^3"
+  },
+  "scripts": {
+    "assets": "capacitor-assets generate",
+    "ios:fix": "bash scripts/ios-fix.sh"
+  }
+}
